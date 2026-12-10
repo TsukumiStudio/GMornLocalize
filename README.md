@@ -77,6 +77,12 @@ keys,ja,en
 ./verify.sh
 ```
 
+### 5. 言語ごとに書体を選ぶ
+
+同じ `FontVariation` をUI全体で使う場合は、Nodeに `gmorn_locale_font.gd` を付けて `configure(font, {"zh_TW": "res://fonts/traditional.ttf"})` を呼びます。翻訳テーブル登録後に呼ぶと、端末の言語から実際に選ばれた翻訳のロケールに対応する書体へ切り替わります。対応しない言語では元の書体へ戻ります。書体は利用側が用意します。
+
+`godot --headless --script addons/gmorn_localize/verify_locale_font.gd` で切り替えを検証できます。
+
 ## ライセンス
 
 [UNLICENSE](UNLICENSE)

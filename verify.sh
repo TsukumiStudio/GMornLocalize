@@ -55,3 +55,4 @@ func _verify() -> void:
 SCRIPT
 "$godot_bin" --headless --editor --path "$work_dir" --script verify_settings.gd
 "$godot_bin" --headless --path "$work_dir" --script verify.gd
+"$godot_bin" --headless --path "$work_dir" --script addons/gmorn_localize/verify_locale_font.gd
